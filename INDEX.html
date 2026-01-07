@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio de Impresión 3D</title>
+    <style>
+        :root {
+            --primary: #007bff;
+            --bg: #121212;
+            --card-bg: #1e1e1e;
+            --text: #ffffff;
+            --accent: #00d4ff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=1000') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h2 {
+            border-left: 5px solid var(--primary);
+            padding-left: 15px;
+            margin-top: 50px;
+        }
+
+        /* Galería Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s;
+            border: 1px solid #333;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card-img {
+            width: 100%;
+            height: 200px;
+            background: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+        }
+
+        .card-info {
+            padding: 20px;
+        }
+
+        .tag {
+            background: var(--primary);
+            font-size: 12px;
+            padding: 5px 10px;
+            border-radius: 20px;
+            text-transform: uppercase;
+        }
+
+        /* Tabla de Precios */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--card-bg);
+            margin-top: 20px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #333;
+        }
+
+        th {
+            background-color: var(--primary);
+        }
+
+        /* Formulario */
+        form {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            display: grid;
+            gap: 15px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            background: #2a2a2a;
+            border: 1px solid #444;
+            color: white;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Laboratorio de Impresión 3D FDM</h1>
+    <p>Calidad industrial en cada capa. Materiales resistentes y acabados detallados.</p>
+    <a href="#contacto" style="color: var(--accent); text-decoration: none; border: 1px solid var(--accent); padding: 10px 20px; border-radius: 5px; margin-top: 20px;">Cotizar Proyecto</a>
+</header>
+
+<div class="container">
+    
+    <section id="sobre-mi">
+        <h2>Especialista en Fabricación FDM</h2>
+        <p>Transformo ideas digitales en objetos físicos funcionales. Utilizo tecnología de extrusión de filamento para crear desde piezas mecánicas de alta resistencia hasta piezas de arte detalladas. Mi compromiso es la precisión y la entrega rápida.</p>
+    </section>
+
+    <section id="galeria">
+        <h2>Proyectos Recientes</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-img">Foto de Proyecto 1</div>
+                <div class="card-info">
+                    <span class="tag">PETG Resistente</span>
+                    <h3>Soporte Mecánico</h3>
+                    <p>Diseño reforzado para carga de 10kg. Relleno al 40%.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">Foto de Proyecto 2</div>
+                <div class="card-info">
+                    <span class="tag">PLA Premium</span>
+                    <h3>Busto Artístico</h3>
+                    <p>Altura de capa 0.12mm para acabado suave sin lijado.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">Foto de Proyecto 3</div>
+                <div class="card-info">
+                    <span class="tag">TPU Flexible</span>
+                    <h3>Funda Protectora</h3>
+                    <p>Pieza elástica para absorción de impactos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="precios">
+        <h2>Tarifas Estimadas</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Categoría</th>
+                    <th>Ejemplos</th>
+                    <th>Precio Base</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Pequeño</td>
+                    <td>Llaveros, engranajes pequeños</td>
+                    <td>$5 - $10 USD</td>
+                </tr>
+                <tr>
+                    <td>Mediano</td>
+                    <td>Macetas, figuras, carcasas</td>
+                    <td>$15 - $40 USD</td>
+                </tr>
+                <tr>
+                    <td>Grande</td>
+                    <td>Cascos, prototipos industriales</td>
+                    <td>$60 - $150+ USD</td>
+                </tr>
+            </tbody>
+        </table>
+        <p><small>* Descuento del 10% en pedidos mayores a 10 unidades. Pedido mínimo $10 USD.</small></p>
+    </section>
+
+    <section id="contacto">
+        <h2>Solicita tu Cotización</h2>
+        <form action="#">
+            <input type="text" placeholder="Tu Nombre completo" required>
+            <input type="email" placeholder="Correo Electrónico" required>
+            <select required>
+                <option value="" disabled selected>Selecciona el material</option>
+                <option value="pla">PLA (Estético/Maquetas)</option>
+                <option value="petg">PETG (Resistente/Funcional)</option>
+                <option value="tpu">TPU (Flexible)</option>
+                <option value="otro">Otro / No estoy seguro</option>
+            </select>
+            <textarea placeholder="Descripción del proyecto (Dimensiones, uso de la pieza, link a STL si tienes...)" rows="5" required></textarea>
+            <button type="submit">Enviar Solicitud de Impresión</button>
+        </form>
+    </section>
+
+</div>
+
+<footer style="text-align: center; padding: 40px; color: #666; font-size: 14px;">
+    &copy; 2024 Mi Taller 3D - Impresión de Filamento Profesional
+</footer>
+
+</body>
+</html>
